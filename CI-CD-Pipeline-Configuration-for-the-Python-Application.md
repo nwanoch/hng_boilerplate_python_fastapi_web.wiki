@@ -1,7 +1,7 @@
 # Overview
 This project uses GitHub Actions for Continuous Integration (CI) and Continuous Deployment (CD). The CI workflow is defined in `ci.yml`, and the CD workflows are defined in `cd.dev.yml`, `cd.staging.yml`, and `cd.prod.yml`. These workflows ensure that the code is tested and deployed automatically whenever changes are pushed to the respective branches.
 
-## CI pipeline Configuration.
+## Continuous Integration (CI).
 
 This guide explains the `ci.yml` configuration for setting up a continuous integration (CI) pipeline using GitHub Actions for the deployment of a python application. The pipeline is designed to build, run migrations and test the application with `PostgreSQL` as the database.
 
