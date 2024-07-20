@@ -14,7 +14,7 @@ In this section we will go over setting up a systemd service to run our FastAPI 
   Group=yourgroup
   WorkingDirectory=/path/to/your/code
   Environment="PATH=/path/to/your/code/virtual/env/bin"
-  ExecStart=/path/to/your/code/virtual/env/bin/uvicorn main:app --host 0.0.0. --port 7001 --reload
+  ExecStart=/path/to/your/code/virtual/env/bin/uvicorn main:app --host 0.0.0.0 --port 7001 --reload
   
   [Install]
   WantedBy=multi-user.target
