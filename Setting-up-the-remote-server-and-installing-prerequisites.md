@@ -37,28 +37,28 @@ pip3 --version
 ```
 
 ## PostgreSQL Setup
-1. **Installing PostgreSQL** \
+1. **Installing PostgreSQL** 
  PostgreSQL is our database of choice. Install PostgreSQL using the following commands:
 
-**Add the PostgreSQL APT repository:** \
+**Add the PostgreSQL APT repository:** 
 ```sh
 sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
 ```
-**Import the repository signing key**: \
+**Import the repository signing key**: 
 ```sh
 wget -qO - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
 ```
-**Update the package lists and install the latest stable version of PostgreSQL**: \
+**Update the package lists and install the latest stable version of PostgreSQL**: 
 ```sh
 sudo apt-get update
 sudo apt-get install postgresql postgresql-contrib
 ```
-**Start and enable the postgresql service**: \
+**Start and enable the postgresql service**: 
 ```sh
 sudo systemctl start postgresql
 sudo systemctl enable postgresql
 ```
-**Check the status**: \
+**Check the status**: 
 ```sh
 sudo systemctl status postgresql
 ```
