@@ -30,7 +30,7 @@ _**After**_: Ensures that the service starts after the network is available. Thi
 
 **_User and Group_**: Specifies the user and group under which the service will run. You should set it to your user and your group
 _**WorkingDirectory**_: Sets the working directory for the service which is the directory with your code. This ensures that any relative paths in your application work correctly.  
-_**Environment**_: Sets the PATH environment variable to include the virtual environment's bin directory. This allows the service to find and use the correct Python interpreter and installed packages.
+_**Environment**_: Sets the PATH environment variable to include the virtual environment's bin directory. This allows the service to find and use the correct Python interpreter and installed packages.  
 _**ExecStart**_: The command to start the service. We're using the uvicorn command from the virtual environment to run the FastAPI application.
 
 _--host_ 0.0.0.0: Allows the application to accept connections from any IP address.  
