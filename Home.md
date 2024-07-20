@@ -7,6 +7,7 @@ This documentation serves as a detailed guide for deploying our application usin
 This guide covers the following aspects: 
 - Setting up the remote server 
 - Installing prerequisites
+- Configuring Nginx and SSL certificates
 - Implementing CI/CD principles using GitHub Actions
 - Deploying to development, staging, and production environments
 - Integrating messaging queues for service communication
