@@ -52,7 +52,8 @@ _**WantedBy**_: Indicates that this service should be started when the system re
 ```bash
    sudo systemctl enable fastapi_dev
 ```
-This creates the necessary symlinks to start the service automatically when the system boots. 
+This creates the necessary symlinks to start the service automatically when the system boots.
+
 5. Check the status of the service to ensure it is running successfully 
 ```bash
    sudo systemctl status fastapi_dev
