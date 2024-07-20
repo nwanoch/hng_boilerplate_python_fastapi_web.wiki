@@ -62,9 +62,9 @@ sudo systemctl enable postgresql
 ```sh
 sudo systemctl status postgresql
 ```
-2. **Configuring PostgreSQL** \
+2. **Configuring PostgreSQL** 
 
-**Switch to the PostgreSQL user to configure the database:** \
+**Switch to the PostgreSQL user to configure the database:** 
 
 ```sh
 sudo -i -u postgres 
