@@ -5,8 +5,7 @@ This documentation serves as a detailed guide for deploying our application usin
 
 # Scope
 This guide covers the following aspects: 
-- Setting up the remote server 
-- Installing prerequisites
+- Setting up the remote server and installing prerequisites
 - Configuring Nginx and SSL certificates
 - Implementing CI/CD principles using GitHub Actions
 - Deploying to development, staging, and production environments
