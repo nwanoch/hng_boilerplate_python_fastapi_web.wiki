@@ -1,7 +1,7 @@
 
 ## NGINX Configuration 
 
-This provides a simple and detailed explanation of the NGINX configuration used to route requests to different backend services based on the environment (production, development, staging). This configuration ensures secure communication, efficient request routing, and proper handling of SSL certificates.
+In this section, we will set up NGINX as a reverse proxy for the application and configure SSL to secure the connection using Let's Encrypt. This ensures that the application is accessible through a domain name and that all communications are encrypted. This provides a simple and detailed explanation of the NGINX configuration used to route requests to different backend services based on the environment (production, development, staging). 
 
 ### Upstream Services
 
@@ -44,9 +44,43 @@ This server block ensures that all HTTP traffic reaching the server (port 80) fo
 - **$host and $request_uri variables**: These variables are used to construct the new HTTPS URL. For example, a request to `http://api-python.boilerplate.hng.tech/path/to/resource` would be redirected to `https://api-python.boilerplate.hng.tech/path/to/resource`.
 
 
+### SSL Configuration with Let's Encrypt
+
+Securing the application with SSL ensures that all communications between the client and server are encrypted. Let's Encrypt provides free SSL certificates and an easy-to-use tool, Certbot, to automate the process.
+
+**Setting Up SSL with Let's Encrypt:**
+
+**1. Install Certbot:**
+
+Certbot is a tool that automates the process of obtaining and renewing SSL certificates from Let's Encrypt.
+
+**Step 1:** Install Certbot and the NGINX plugin:
+
+```bash
+sudo apt update
+sudo apt install certbot python3-certbot-nginx
+```
+
+**2. Obtain an SSL Certificate:**
+
+Certbot will automatically configure NGINX to use the obtained SSL certificate.
+
+**Step 1:** Run Certbot and follow the prompts to obtain and install the certificate:
+
+```bash
+sudo certbot --nginx -d your-domain.com
+```
+
+- Certbot will ask for your email address and agreement to the terms of service.
+- Certbot will attempt to obtain a certificate for `your-domain.com` and configure NGINX to use it.
+
+**3. Verify SSL Configuration:**
+
+Certbot modifies your NGINX configuration to include SSL settings. Verify that the NGINX configuration includes the SSL directives.
+
 ### HTTPS Server Blocks
 
-These server blocks handle secure (HTTPS) requests and send them to the appropriate upstream server. Each environment has its own server block with SSL certificates and proxy settings. SSL certificates can be acquired using lets encrypt.
+These server blocks handle secure (HTTPS) requests and send them to the appropriate upstream server. Each environment has its own server block with SSL certificates and proxy settings.
 
 #### Production Environment
 
@@ -82,9 +116,6 @@ ssl_certificate_key /etc/letsencrypt/live/api-python.boilerplate.hng.tech/privke
 
 - **location /**: This block applies to all requests (/) received by this server.
 - **proxy_set_header directives**: These directives configure headers that are added to the request before it's forwarded to the backend server.
-
-
-
 
 
 
