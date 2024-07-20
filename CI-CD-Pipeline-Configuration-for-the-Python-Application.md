@@ -257,7 +257,7 @@ The CI pipeline ensures that code changes are automatically tested and validated
 2. **CI workflow triggers**: The `ci.yml` workflow is triggered on push and pull requests to the main, staging, and dev branches.
 3. **CI workflow runs**: The `ci.yml` workflow executes the tasks outlined above.
 4. **CD workflow triggers**: On completion of the `ci.yml` workflow, the corresponding CD workflow (`cd.dev.yml`, `cd.staging.yml`, or `cd.prod.yml`) is triggered.
-5. CD workflow runs: The CD workflow executes the tasks outlined above, deploying the code to the specified environment.
+5. **CD workflow runs**: The CD workflow executes the tasks outlined above, deploying the code to the specified environment.
 
 
 
