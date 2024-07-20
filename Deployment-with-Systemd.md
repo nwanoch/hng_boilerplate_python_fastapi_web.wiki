@@ -5,7 +5,7 @@ In this section we will go over setting up a systemd service to run our FastAPI 
 ## Steps to configure systemd
 1. For deploying the dev branch, create a new file named `fastapi_dev.service` in the `/etc/systemd/system/` directory with the following configuration. You can use similar configurations for your main and staging branches.
 ```bash
-     [Unit]
+  [Unit]
   Description=FastAPI development server
   After=network.target
   
