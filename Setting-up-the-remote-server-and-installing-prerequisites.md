@@ -104,41 +104,57 @@ Exit the PostgreSQL prompt:
 
 ## NGINX installation
 Nginx is a powerful web server that will be used to serve our application and handle requests.
-Install Nginx using the following command: \
+Install Nginx using the following command: 
 
 ```sh
 sudo apt install nginx -y
 ```
-Verify the installation: \
+Verify the installation: 
 ```sh
 sudo apt install nginx -y
 ```
-Start and enable Nginx: \
+Start and enable Nginx: 
 ```sh
 sudo systemctl start nginx
 sudo systemctl enable nginx
 ```
 ## RabbitMQ and Celery installation
 RabbitMQ is a message broker that Celery uses to handle asynchronous tasks
-Install RabbitMQ using the following commands: \
+Install RabbitMQ using the following commands: 
 ```sh
 sudo apt install rabbitmq-server -y
 
 ```
-Verify the installation: \
+Verify the installation: 
 ```sh
 sudo systemctl status rabbitmq-server
 
 ```
-Start and enable RabbitMQ: \
+Start and enable RabbitMQ: 
 ```sh
 sudo systemctl start rabbitmq-server
 sudo systemctl enable rabbitmq-server
 ```
-Install Celery using pip: \
+Install Celery using pip: 
 ```sh
 pip install -U celery
 
 ```
 
 ## Cloning of repo and creating of app directories
+1. The repository should be cloned into the server using the following command:
+```sh
+git clone <repository-url>
+```
+Replace the <repository-url> with the github repository url of the app.
+```sh
+git clone https://github.com/hngprojects/hng_boilerplate_python_fastapi_web.git
+```
+2. Make copies of the directory renaming them to dev, staging and prod respectively.
+```sh
+cp -r /path/to/your/application/yourrepository/* /path/to/your/application/dev/
+cp -r /path/to/your/application/yourrepository/* /path/to/your/application/staging/
+cp -r /path/to/your/application/yourrepository/* /path/to/your/application/prod/
+```
+
+
