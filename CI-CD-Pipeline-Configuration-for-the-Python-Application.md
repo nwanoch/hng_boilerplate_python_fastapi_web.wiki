@@ -194,7 +194,7 @@ This section specifies the events that trigger the workflow. Here, the workflow 
 3. **Jobs**
 The jobs section defines the tasks that will be executed when the workflow is triggered. There are two jobs defined: `on-success` and `on-failure`.
 
-    3.1. On-Success Job
+    3.1.** On-Success Job**
 ```sh
 jobs:
   on-success:
@@ -232,7 +232,7 @@ jobs:
             - **`source .venv/bin/activate`**: Activate the virtual environment.
             - **`pip install -r requirements.txt`**: Install the required dependencies.
 
-    3.2. On-Failure Job
+    3.2. **On-Failure Job**
 ```sh
   on-failure:
     runs-on: ubuntu-latest
