@@ -2,6 +2,6 @@
 
 * Nwanochie Emmanuel
 * Omolara Adeboye
-* Nwanochie Sarah Aligbe
+* Sarah Aligbe
 * Divine Kenechukwu
 * Aisha Muhammad
