@@ -4,7 +4,7 @@ Welcome to the hng_boilerplate_python_fastapi_web wiki!
 This documentation serves as a detailed guide for deploying our application using GitHub Actions. It encompasses the setup of the remote server, installation of prerequisites, and deployment processes for various environments (development, staging, and production). Additionally, it leverages Continuous Integration and Continuous Deployment (CI/CD) principles to establish a streamlined and dependable deployment pipeline.
 
 # Scope
-This guide covers the following aspects: \
+This guide covers the following aspects: 
 - Setting up the remote server 
 - Installing prerequisites
 - Implementing CI/CD principles using GitHub Actions
@@ -12,7 +12,7 @@ This guide covers the following aspects: \
 - Integrating messaging queues for service communication
 
 # Objective
-The primary objectives of this guide include: \
+The primary objectives of this guide include: 
 - ensuring a seamless and reliable deployment process for our application, leveraging the power of GitHub Actions and CI/CD principles.
 - automating build, test, and deployment processes for the application
 - integrating a messaging queue to enable communication between services
