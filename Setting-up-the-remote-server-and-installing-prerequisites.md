@@ -156,5 +156,16 @@ cp -r /path/to/your/application/yourrepository/* /path/to/your/application/dev/
 cp -r /path/to/your/application/yourrepository/* /path/to/your/application/staging/
 cp -r /path/to/your/application/yourrepository/* /path/to/your/application/prod/
 ```
+You alternatively, within the location of application directory, first, rename the directory `hng_boilerplate_python_fastapi_web` to a manageable name.
 
+```sh
+mv hng_boilerplate_python_fastapi_web source_code
+```
+
+```sh
+cp -r source_code source_dev_code
+cp -r source_code source_staging_code
+cp -r source_code source_prod_code
+```
+These application directories represent the dev, staging and prod environments repectively.
 
