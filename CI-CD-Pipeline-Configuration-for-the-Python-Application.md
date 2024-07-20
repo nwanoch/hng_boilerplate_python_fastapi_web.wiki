@@ -3,7 +3,7 @@ This project uses GitHub Actions for Continuous Integration (CI) and Continuous 
 
 ## CI pipeline Configuration.
 
-This guide explains the `ci.yml` configuration for setting up a continuous integration (CI) pipeline using GitHub Actions for the deployment of a python application. The pipeline is designed to build, test, run migrations and tests the application with `PostgreSQL` as the database.
+This guide explains the `ci.yml` configuration for setting up a continuous integration (CI) pipeline using GitHub Actions for the deployment of a python application. The pipeline is designed to build, run migrations and test the application with `PostgreSQL` as the database.
 
 ### Triggering the Workflow.
 
