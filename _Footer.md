@@ -1,5 +1,7 @@
-- Nwanochie Emmanuel
-- Omolara Adeboye
-- Sarah Aligbe
-- Divine Kenechukwu
-- Aisha Muhammad
+## Prepared By Devops Python Team
+
+* Nwanochie Emmanuel
+* Omolara Adeboye
+* Nwanochie Sarah Aligbe
+* Divine Kenechukwu
+* Aisha Muhammad
