@@ -13,9 +13,9 @@ This guide covers the following aspects:
 
 # Objective
 The primary objectives of this guide include: 
-- ensuring a seamless and reliable deployment process for our application, leveraging the power of GitHub Actions and CI/CD principles.
-- automating build, test, and deployment processes for the application
-- integrating a messaging queue to enable communication between services
-- achieving 99% uptime and ensure projects are accessible via domain names
+- Ensuring a seamless and reliable deployment process for our application, leveraging the power of GitHub Actions and CI/CD principles.
+- Automating build, test, and deployment processes for the application
+- Integrating a messaging queue to enable communication between services
+- Achieving 99% uptime and ensure projects are accessible via domain names
 
 
