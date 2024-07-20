@@ -3,5 +3,5 @@
 * Nwanochie Emmanuel
 * Omolara Adeboye
 * Sarah Aligbe
-* Divine Kenechukwu
+* Divine Onyekwuluje
 * Aisha Muhammad
