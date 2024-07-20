@@ -40,38 +40,39 @@ pip3 --version
 1. **Installing PostgreSQL** \
  PostgreSQL is our database of choice. Install PostgreSQL using the following commands:
 
-- Add the PostgreSQL APT repository:
+**Add the PostgreSQL APT repository:** \
 ```sh
 sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
 ```
-- Import the repository signing key:
+**Import the repository signing key**: \
 ```sh
 wget -qO - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
 ```
-- Update the package lists and install the latest stable version of PostgreSQL:
+**Update the package lists and install the latest stable version of PostgreSQL**: \
 ```sh
 sudo apt-get update
 sudo apt-get install postgresql postgresql-contrib
 ```
-- Start and enable the postgresql service
+**Start and enable the postgresql service**: \
 ```sh
 sudo systemctl start postgresql
 sudo systemctl enable postgresql
 ```
-- Check the status
+**Check the status**: \
 ```sh
 sudo systemctl status postgresql
 ```
-2. Configuring PostgreSQL
-- Switch to the PostgreSQL user to configure the database:
+2. **Configuring PostgreSQL** \
+
+**Switch to the PostgreSQL user to configure the database:** \
 
 ```sh
 sudo -i -u postgres 
 ```
--Setup Databases and Users
+**Setup Databases and Users** \
 Create a new PostgreSQL user and databases for the application:
 
-    - Create a new user:
+- Create a new user:
 
 ```sh
 createuser <user-name> --pwprompt
@@ -86,7 +87,7 @@ Create three databases for the dev, staging and prod respectively by replacing <
 e.g 
 `python_dev_db`, `python_staging_db`, `python_prod_db`
 
-    - Grant all privileges on the database to the new user:
+- Grant all privileges on the database to the new user:
 ```sh
 GRANT ALL PRIVILEGES ON DATABASE <new-db> TO <user-name>;
 ```
