@@ -77,3 +77,6 @@ This creates the necessary symlinks to start the service automatically when the 
    Ensure these paths correctly point to the respective directories for each environment.
 
 
+This detailed guide explains each step of the systemd configuration process, providing context and rationale for the choices made. It should help users understand not just how to set up the service, but why each part of the configuration is important.
+
+
