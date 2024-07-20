@@ -118,6 +118,12 @@ Start and enable Nginx:
 sudo systemctl start nginx
 sudo systemctl enable nginx
 ```
+Create a configuration file in the `conf.d` directory. Within this directory, the conf.d folder is often used to store additional configuration files. This is especially necessary if the server is shared between multiple teams.
+```sh
+sudo touch /etc/nginx/conf.d/<pythonapp.conf>
+```
+Replace <pythonapp.conf> with the name of the configuration file.
+
 ## RabbitMQ and Celery installation
 RabbitMQ is a message broker that Celery uses to handle asynchronous tasks
 Install RabbitMQ using the following commands: 
