@@ -148,7 +148,13 @@ pip install -U celery
 ```
 
 ## Cloning of repo and creating of app directories
-1. The repository should be cloned into the server using the following command:
+1. Create a directory named `python` and change into the directory
+```sh
+mkdir python
+cd python
+```
+
+2. The repository should be cloned into the created directory using the following command:
 ```sh
 git clone <repository-url>
 ```
@@ -156,7 +162,7 @@ Replace the <repository-url> with the github repository url of the app.
 ```sh
 git clone https://github.com/hngprojects/hng_boilerplate_python_fastapi_web.git
 ```
-2. Make copies of the directory renaming them to dev, staging and prod respectively.
+3. Make copies of the directory renaming them to dev, staging and prod respectively.
 ```sh
 cp -r /path/to/your/application/yourrepository/* /path/to/your/application/dev/
 cp -r /path/to/your/application/yourrepository/* /path/to/your/application/staging/
