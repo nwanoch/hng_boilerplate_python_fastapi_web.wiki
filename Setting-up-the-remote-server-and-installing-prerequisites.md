@@ -2,7 +2,7 @@
 To ensure our application runs smoothly, we need to set up a remote server with all the necessary prerequisites. This includes installing Git, Python, pip, and PostgreSQL. This guide walks you through each step, ensuring your server is ready for deployment.
 
 ## Server Setup
-1. **Accessing the Remote Server**
+1. **Accessing the Remote Server** \
 To access the remote server, you will need SSH credentials. Use the following command to connect to your server:
 
 ```sh
