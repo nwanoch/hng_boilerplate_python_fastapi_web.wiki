@@ -194,7 +194,7 @@ This section specifies the events that trigger the workflow. Here, the workflow 
 3. **Jobs**
 The jobs section defines the tasks that will be executed when the workflow is triggered. There are two jobs defined: `on-success` and `on-failure`.
 
-    3.1.** On-Success Job**
+    3.1. **On-Success Job**
 ```sh
 jobs:
   on-success:
@@ -249,7 +249,7 @@ jobs:
     - **`Run`**: Prints a message indicating that the triggering workflow failed.
 
 ## Summary
-The CI pipeline ensures that code changes are automatically tested and validated, maintaining the integrity and reliability of the application. The `cd.dev.yml` workflow is designed to deploy the dev branch to a remote server when the CI workflow completes successfully. It uses SSH to connect to the server, pull the latest code, activate the virtual environment, and install dependencies. If the CI workflow fails, it prints a failure message.
+The CI pipeline ensures that code changes are automatically tested and validated, maintaining the integrity and reliability of the application. The CD pipeline is designed to deploy the branches to a remote server when the CI workflow completes successfully. It uses SSH to connect to the server, pull the latest code, activate the virtual environment, and install dependencies. If the CI workflow fails, it prints a failure message.
 
 
 ## Walkthrough of the CI/CD Pipeline
@@ -257,7 +257,7 @@ The CI pipeline ensures that code changes are automatically tested and validated
 2. **CI workflow triggers**: The `ci.yml` workflow is triggered on push and pull requests to the main, staging, and dev branches.
 3. **CI workflow runs**: The `ci.yml` workflow executes the tasks outlined above.
 4. **CD workflow triggers**: On completion of the `ci.yml` workflow, the corresponding CD workflow (`cd.dev.yml`, `cd.staging.yml`, or `cd.prod.yml`) is triggered.
-5. **CD workflow runs**: The CD workflow executes the tasks outlined above, deploying the code to the specified environment.
+5. **CD workflow runs**: The CD workflow executes the tasks outlined above, deploying the code to the specified environment if the CI workflow is successful and exits if the CI workflow fails.
 
 
 
