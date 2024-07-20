@@ -124,7 +124,7 @@ sudo touch /etc/nginx/conf.d/<pythonapp.conf>
 ```
 Replace <pythonapp.conf> with the name of the configuration file.
 
-## RabbitMQ and Celery installation
+## RabbitMQ 
 RabbitMQ is a message broker that Celery uses to handle asynchronous tasks
 Install RabbitMQ using the following commands: 
 ```sh
@@ -140,11 +140,6 @@ Start and enable RabbitMQ:
 ```sh
 sudo systemctl start rabbitmq-server
 sudo systemctl enable rabbitmq-server
-```
-Install Celery using pip: 
-```sh
-pip install -U celery
-
 ```
 
 ## Cloning of repo and creating of app directories
