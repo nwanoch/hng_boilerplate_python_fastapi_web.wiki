@@ -1,4 +1,25 @@
-We will be using node exporter to scrape system metrics and grafana for visualization and alerts.
+# Setting Up Monitoring Infrastructure with Node Exporter, Prometheus, and Grafana
+
+## Introduction
+
+This guide provides step-by-step instructions for setting up a comprehensive monitoring infrastructure using Node Exporter, Prometheus, and Grafana. This setup is designed to enable efficient system metric collection, storage, and visualization, with a focus on accommodating the needs of a Python DevOps team.
+
+Key components covered in this documentation:
+- Node Exporter: For collecting and exposing system metrics
+- Prometheus: For scraping and storing time-series data
+- Grafana: For visualizing metrics and setting up alerts
+
+The guide is structured to walk you through the installation and configuration of each component, including:
+- Detailed installation steps for each tool
+- Creation of necessary system users and directories
+- Configuration of systemd service files for automatic startup
+- Basic setup of Prometheus to scrape Node Exporter metrics
+- Initial Grafana configuration
+
+Additionally, this document includes a section on Grafana user management and access control, ensuring that you can properly manage user access and permissions within your monitoring setup.
+
+By following this guide, you'll establish a robust monitoring system capable of tracking system performance, visualizing key metrics, and setting up alerts for your DevOps environment.
+
 ## Node exporter Installation
 Lets start with the installation of the node exporter
 1. Download and Install Node exporter
@@ -210,3 +231,52 @@ sudo systemctl daemon-reload
 sudo systemctl start grafana-python
 sudo systemctl enable grafana-python
 ```
+
+# Grafana User Management and Access Control
+
+## Creating Users
+
+1. Navigate to "Server Admin" > "Users"
+2. Click "Invite User" or "New User"
+3. Fill in required details:
+   - Name
+   - Email
+   - Username (if "New User")
+   - Password (if "New User")
+4. Set organization and role
+5. Click "Submit"
+
+## Access Control
+
+### Roles
+
+- **Admin**: Full access to all organizations
+- **Editor**: Can edit and create dashboards
+- **Viewer**: Can view dashboards
+
+### Organization Roles
+
+- **Admin**: Manage users and permissions within the organization
+- **Editor**: Edit and create dashboards
+- **Viewer**: View dashboards
+
+### Teams
+
+1. Go to "Configuration" > "Teams"
+2. Click "New Team"
+3. Add members and set permissions
+
+### Folder Permissions
+
+1. Navigate to the desired folder
+2. Click the gear icon > "Permissions"
+3. Add users, teams, or roles
+4. Set appropriate access levels
+
+### Dashboard Permissions
+
+1. Open the dashboard
+2. Click the gear icon > "Permissions"
+3. Add users, teams, or roles
+4. Set viewer, editor, or admin access
+
