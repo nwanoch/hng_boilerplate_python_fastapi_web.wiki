@@ -1,4 +1,4 @@
-We will be using node exporter to scrape system metrics and grafana for visualization.
+We will be using node exporter to scrape system metrics and grafana for visualization and alerts.
 ## Node exporter Installation
 Lets start with the installation of the node exporter
 1. Download and Install Node exporter
@@ -63,27 +63,27 @@ rm -rf prometheus-2.53.1.linux-amd64.tar.gz
 ```
 - Create a system user for Prometheus
 ```sh
-sudo useradd -rs /bin/false prometheus-python
+sudo useradd -rs /bin/false prometheus
 ```
 
 - Create necessary directories and set permissions
 ```sh
-sudo mkdir /etc/prometheus-python /var/lib/prometheus-python
-sudo chown prometheus-python:prometheus-python /etc/prometheus-python /var/lib/prometheus-python
-sudo chown -R prometheus-python:prometheus-python /opt/prometheus-python/
+sudo mkdir /etc/prometheus /var/lib/prometheus-python
+sudo chown prometheus:prometheus /etc/prometheus /var/lib/prometheus-python
+sudo chown -R prometheus:prometheus /opt/prometheus-python/
 ```
 
-The command `sudo mkdir /etc/prometheus-python` `/var/lib/prometheus-python` creates two directories:
+The command `sudo mkdir /etc/prometheus` `/var/lib/prometheus` creates two directories:
 
-**`/etc/prometheus-python`**: This is typically used for configuration files related to Prometheus. This is where your Prometheus configuration file (`prometheus.yml`) is placed.
+**`/etc/prometheus`**: This is typically used for configuration files related to Prometheus. This is where your Prometheus configuration file (`prometheus.yml`) is placed.
 
-**`/var/lib/prometheus-python`**: This directory is generally used for storing Prometheus data, such as time series data.
+**`/var/lib/prometheus`**: This directory is generally used for storing Prometheus data, such as time series data.
 
-The command `sudo chown prometheus-python:prometheus-python /etc/prometheus-python /var/lib/prometheus-python` changes the ownership of the directories. This ensures that the `prometheus-python` user has the necessary permissions to read and write to these directories, which is essential for Prometheus to operate correctly when running under this specific user.
+The command `sudo chown prometheus:prometheus /etc/prometheus /var/lib/prometheus-python` changes the ownership of the directories. This ensures that the `prometheus` user has the necessary permissions to read and write to these directories, which is essential for Prometheus to operate correctly when running under this specific user.
 
-- Finally, create a configuration file in the `etc/prometheus-python`
+- Finally, create a configuration file in the `etc/prometheus`
 ```sh
-sudo nano /etc/prometheus-python/prometheus.yml
+sudo nano /etc/prometheus/prometheus.yml
 ```
 
 Add the following to the configuration file:
@@ -115,7 +115,7 @@ User=prometheus-python
 Group=prometheus-python
 Type=simple
 ExecStart=/opt/prometheus-python/prometheus \
-  --config.file /etc/prometheus-python/prometheus.yml \
+  --config.file /etc/prometheus/prometheus.yml \
   --storage.tsdb.path /var/lib/prometheus-python/ \
   --web.console.templates=/opt/prometheus-python/consoles \
   --web.console.libraries=/opt/prometheus-python/console_libraries \
@@ -132,8 +132,8 @@ This systemd service file that configures a Prometheus instance for the Python D
 **Service Description**
 - Starts a Prometheus instance specifically for the Python DevOps Team. \
 **Service Configuration**
-- Runs as the prometheus-python user and group.
-- Uses the prometheus.yml configuration file located in /etc/prometheus-python/.
+- Runs as the prometheususer and group.
+- Uses the prometheus.yml configuration file located in /etc/prometheus/.
 - Stores metrics in /var/lib/prometheus-python/.
 - Serves the Prometheus web console on port 9091. \
 **Service Management**
