@@ -1,6 +1,6 @@
 # Server Troubleshooting And Resolution Guide
 
-## Troubleshooting and Resolving High CPU Usage in Linux
+# Troubleshooting and Resolving High CPU Usage in Linux
 
 **Alert Rule**
 ```bash
@@ -65,7 +65,7 @@ or force kill: `kill -9 <PID>
  sudo systemctl disable <service_name>
  ```
 
-## Post-Resolution Actions
+**Post-Resolution Actions**
 
 14. **Document and Report**
  - Record actions taken and their effects
@@ -84,7 +84,7 @@ or force kill: `kill -9 <PID>
 
 > **Note:** Always backup your system before making significant changes, and test in a non-production environment first.
 
-## Troubleshooting and Resolving Low Memory Space in Linux
+# Troubleshooting and Resolving Low Memory Space in Linux
 
 **Alert rule**
 ```bash
@@ -183,7 +183,7 @@ sudo apt clean
 If issues persist, consider adding more RAM to your system.
 
 
-## Troubleshooting and Resolving Low Disk Space
+# Troubleshooting and Resolving Low Disk Space
 
 **Alert rule**
 ```bash
@@ -256,7 +256,7 @@ sudo docker system prune -af
 
 6. Consider adding more disk space or storage to the server if disk space issues persist.
 
-## Troubleshooting and resolving Network Traffic Issues
+# Troubleshooting and resolving Network Traffic Issues
 
 **Alert rule**
 ```bash
@@ -273,7 +273,7 @@ irate(node_network_transmit_bytes_total{instance="localhost:9100",job="node_expo
 - Implement caching mechanisms
 - Consider load balancing or CDN solutions
 
-## Troubleshooting and Resolving Network Errors
+# Troubleshooting and Resolving Network Errors
 **Alert rule**
 ```bash
 increase(node_network_transmit_errs_total[1h]) + increase(node_network_receive_errs_total[1h])
@@ -290,7 +290,7 @@ traceroute <host>`
 - Check firewall rules
 - Renew or reconfigure SSL/TLS certificates
 
-## Troubleshooting and Resolving Disk I/O Issues
+# Troubleshooting and Resolving Disk I/O Issues
 
 Symptoms
 - High disk usage
@@ -309,7 +309,7 @@ du -sh /*`
 - Consider upgrading to SSDs or faster storage
 - Adjust file system parameters (e.g., noatime mount option)
 
-## Troubleshooting and Resolving System Reboot Alert Resolution
+# Troubleshooting and Resolving System Reboot Alert Resolution
 **Alert Rule:**
 ```bash
 node_time_seconds{instance="localhost:9100",job="node_exporter"} - node_boot_time_seconds{instance="localhost:9100",job="node_exporter"}
@@ -363,12 +363,12 @@ d. Software update
 - Implement preventive measures
 - Update runbook if necessary
 
-## Troubleshooting and Resolving High System Load Alert
+# Troubleshooting and Resolving High System Load Alert
 
-### Alert Description:
+**Alert Description:**
 This alert triggers when the 1-minute load average on a system exceeds a certain percentage of available CPU cores.
 
-### Alert Rule:
+**Alert Rule:**
 ```bash
 scalar(node_load1{instance="localhost:9100",job="node_exporter"}) * 100 / count(count(node_cpu_seconds_total{instance="localhost:9100",job="node_exporter"}) by (cpu))
 ```
