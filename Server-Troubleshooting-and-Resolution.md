@@ -1,4 +1,6 @@
-# Troubleshooting High CPU Usage in Linux
+# Server Troubleshooting And Resolution Guide
+
+## Troubleshooting High CPU Usage in Linux
 
 If Prometheus and Grafana indicate high CPU usage on your Linux system, follow these steps to investigate and resolve the issue:
 
@@ -43,7 +45,6 @@ If I/O wait is high, use iostat to monitor disk I/O:
 iostat -xz 1 10
 ```
 
-
 ### Resolution steps:
 1. Terminate unnecessary processes:
 ```sh
@@ -76,7 +77,7 @@ sudo systemctl disable <service_name>
 ```
 Backup your system before making significant changes, and always test in a non-production environment first.
 
-# Troubleshooting and Resolving Low Memory Space in Linux
+## Troubleshooting and Resolving Low Memory Space in Linux
 
 When your Linux system is running low on memory, follow these steps to diagnose and address the issue:
 
@@ -171,7 +172,7 @@ sudo apt clean
 If issues persist, consider adding more RAM to your system.
 
 
-# Troubleshooting and Resolving Low Disk Space on a Linux Server
+## Troubleshooting and Resolving Low Disk Space on a Linux Server
 
 Low disk space on a Linux server can cause various issues, including application crashes and system instability. This guide provides steps and commands to troubleshoot and resolve low disk space issues.
 
@@ -239,10 +240,7 @@ sudo docker system prune -af
 
 6. Consider adding more disk space or storage to the server if disk space issues persist.
 
-
-# Server Troubleshooting And Resolution Guide
-
-## Network Traffic Issues
+## Troubleshooting Network Traffic Issues
 
 ### Symptoms
 - Slow response times
@@ -258,7 +256,7 @@ sudo docker system prune -af
 - Implement caching mechanisms
 - Consider load balancing or CDN solutions
 
-## Network Errors
+## Troubleshooting Network Errors
 
 ### Symptoms
 - Connection timeouts
@@ -287,6 +285,7 @@ traceroute <host>`
 2. Check disk usage: `df -h
 du -sh /*`
 3. Identify processes causing high I/O: `iotop`
+
 ### Resolution
 - Optimize database queries
 - Implement proper indexing
